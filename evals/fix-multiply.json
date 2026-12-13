@@ -1,0 +1,11 @@
+{
+  "name": "fix-multiply-bug",
+  "input": {
+    "code": "def multiply(a, b):\n    return a + b",
+    "issue": "multiply should multiply, not add"
+  },
+  "expected": {
+    "test_code": "assert multiply(3, 4) == 12",
+    "exit_code": 0
+  }
+}
