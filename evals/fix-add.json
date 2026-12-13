@@ -1,0 +1,11 @@
+{
+  "name": "fix-add-bug",
+  "input": {
+    "code": "def add(a, b):\n    return a - b",
+    "issue": "add should add, not subtract"
+  },
+  "expected": {
+    "test_code": "assert add(2, 3) == 5",
+    "exit_code": 0
+  }
+}
